@@ -56,7 +56,7 @@ public class AboutMe {
 ## 📈 Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d0221&color=c4b5fd&line=ff2bd6&point=22d3ee&area=true&area_color=a855f7&title_color=ff2bd6&hide_border=true&radius=16&custom_title=Contribution%20Activity" width="100%" alt="Activity graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samilange&bg_color=0d0221&color=c4b5fd&line=ff2bd6&point=22d3ee&area=true&area_color=a855f7&title_color=ff2bd6&hide_border=true&radius=16&custom_title=Contribution%20Activity" width="100%" alt="Activity graph"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%"/>
@@ -65,9 +65,9 @@ public class AboutMe {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake-light.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake-dark.svg" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samilange/samilange/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samilange/samilange/output/snake-light.svg"/>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/samilange/samilange/output/snake-dark.svg" width="100%"/>
   </picture>
 </p>
 
