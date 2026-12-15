@@ -11,15 +11,15 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=FF2BD6&center=true&vCenter=true&width=620&lines=Hey+there!+Welcome+to+my+profile+%F0%9F%91%8B;Student+%26+aspiring+developer;Writing+Java+%26+C%2B%2B+%E2%98%95;Building+things+for+the+web+%F0%9F%8C%90;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=E8453C&center=true&vCenter=true&width=620&lines=Hey+there!+Welcome+to+my+profile+%F0%9F%91%8B;Student+%26+aspiring+developer;Writing+Java+%26+C%2B%2B+%E2%98%95;Building+things+for+the+web+%F0%9F%8C%90;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=a855f7&style=for-the-badge" alt="Profile views"/>
-  <a href="https://linkedin.com/in/sami-lange-1203653bb"><img src="https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn"/></a>
-  <a href="https://discord.com/users/1469354136330830088"><img src="https://img.shields.io/badge/Discord-0d0221?style=for-the-badge&logo=discord&logoColor=ff2bd6" alt="Discord"/></a>
-  <a href="mailto:lane.sami@gmx.de"><img src="https://img.shields.io/badge/E--Mail-0d0221?style=for-the-badge&logo=gmail&logoColor=a855f7" alt="E-Mail"/></a>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=e8453c&style=for-the-badge" alt="Profile views"/>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-8e3b2c?style=for-the-badge&logo=linkedin&logoColor=fbe6d4" alt="LinkedIn"/></a>
+  <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-8e3b2c?style=for-the-badge&logo=discord&logoColor=fbe6d4" alt="Discord"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/E--Mail-8e3b2c?style=for-the-badge&logo=gmail&logoColor=fbe6d4" alt="E-Mail"/></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%"/>
@@ -56,7 +56,7 @@ public class AboutMe {
 ## 📈 Activity
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+  <img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="3D contribution graph"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%"/>
@@ -65,13 +65,12 @@ public class AboutMe {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samilange/samilange/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samilange/samilange/output/snake-light.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/samilange/samilange/output/snake-dark.svg" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake-light.svg"/>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake-dark.svg" width="100%"/>
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:a855f7,100:ff2bd6&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8e3b2c,50:e8453c,100:f6c99b&height=120&section=footer" width="100%"/>
 </p>
-
