@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=e8453c&style=for-the-badge" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=samilange&label=PROFILE%20VIEWS&color=e8453c&style=for-the-badge" alt="Profile views"/>
   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-8e3b2c?style=for-the-badge&logo=linkedin&logoColor=fbe6d4" alt="LinkedIn"/></a>
   <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-8e3b2c?style=for-the-badge&logo=discord&logoColor=fbe6d4" alt="Discord"/></a>
   <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/E--Mail-8e3b2c?style=for-the-badge&logo=gmail&logoColor=fbe6d4" alt="E-Mail"/></a>
