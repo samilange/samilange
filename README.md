@@ -17,9 +17,9 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=a855f7&style=for-the-badge" alt="Profile views"/>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn"/></a>
-  <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-0d0221?style=for-the-badge&logo=discord&logoColor=ff2bd6" alt="Discord"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/E--Mail-0d0221?style=for-the-badge&logo=gmail&logoColor=a855f7" alt="E-Mail"/></a>
+  <a href="https://linkedin.com/in/sami-lange-1203653bb"><img src="https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn"/></a>
+  <a href="https://discord.com/users/1469354136330830088"><img src="https://img.shields.io/badge/Discord-0d0221?style=for-the-badge&logo=discord&logoColor=ff2bd6" alt="Discord"/></a>
+  <a href="mailto:lane.sami@gmx.de"><img src="https://img.shields.io/badge/E--Mail-0d0221?style=for-the-badge&logo=gmail&logoColor=a855f7" alt="E-Mail"/></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%"/>
