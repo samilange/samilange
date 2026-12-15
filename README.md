@@ -67,7 +67,7 @@ public class AboutMe {
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samilange/samilange/output/snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samilange/samilange/output/snake-light.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/samilange/samilange/output/snake-dark.svg" width="100%"/>
+    <img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="3D contribution graph"/>
   </picture>
 </p>
 
