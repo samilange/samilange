@@ -68,7 +68,7 @@
 
     <!-- text -->
     <g class="fade">
-      <text class="title flicker" x="600" y="150" text-anchor="middle" fill="url(#neon)" filter="url(#glow)">SAMI</text>
+      <text class="title flicker" x="600" y="150" text-anchor="middle" fill="url(#neon)" filter="url(#glow)">S A M I</text>
       <text class="sub" x="600" y="196" text-anchor="middle">&lt; STUDENT · DEVELOPER · LEARNER /&gt;</text>
     </g>
 
